@@ -21,4 +21,4 @@ Instead of relying on global variables, the codebase is split into four single-r
 
 ## Acknowledgments
 
-* Built for [The Odin Project - Project: Tic Tac Toe](https://theodinproject.com).
+* Built for [The Odin Project - Project: Tic Tac Toe](https://www.theodinproject.com/lessons/node-path-javascript-tic-tac-toe).
