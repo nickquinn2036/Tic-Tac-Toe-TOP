@@ -106,7 +106,7 @@ const GameController = (function () {
     };
 
     for (let index of emptySpots){
-        if(wouldWin(index, O)) return playRound(index);
+        if(wouldWin(index, "O")) return playRound(index);
     }
 
     for(let index of emptySpots){
